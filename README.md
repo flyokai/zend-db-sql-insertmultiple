@@ -86,8 +86,8 @@ $insert->values(['c@d.com', 'C'], InsertMultiple::VALUES_MERGE);       // append
 
 ## See also
 
-- [`flyokai/laminas-db-bulk-update`](../laminas-db-bulk-update/README.md) — `InsertOnDuplicate` extends `InsertMultiple` with upsert behaviour and ID resolution
-- [`flyokai/laminas-db`](../laminas-db/README.md) — base abstraction
+- [`flyokai/laminas-db-bulk-update`](https://github.com/flyokai/laminas-db-bulk-update) — `InsertOnDuplicate` extends `InsertMultiple` with upsert behaviour and ID resolution
+- [`flyokai/laminas-db`](https://github.com/flyokai/laminas-db) — base abstraction
 
 ## License
 
